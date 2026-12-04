@@ -1,0 +1,62 @@
+GLOBAL STYLES
+body {
+    background-color: #f8f9fa;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* TABLE */
+table {
+    background-color: white;
+}
+
+table th {
+    background-color: #343a40;
+    color: white;
+}
+
+/* BUTTONS */
+.btn-success {
+    border-radius: 20px;
+}
+
+.btn-primary {
+    border-radius: 20px;
+}
+
+/* FORMS */
+form input, form select, form textarea {
+    border-radius: 10px;
+}
+
+.search-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-form button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.search-form button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background-color: #084298;
+}

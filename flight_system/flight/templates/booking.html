@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Book Flight</h3>
+
+{% if error %}
+<div class="alert alert-danger">{{ error }}</div>
+{% endif %}
+
+<form method="post">
+{% csrf_token %}
+
+<label>Select Flight</label>
+<select name="flight_id" class="form-control mb-2">
+    {% for flight in flights %}
+        <option value="{{ flight.id }}"
+            {% if selected_flight and flight.id == selected_flight.id %}
+                selected
+            {% endif %}>
+            {{ flight.flight_no }} | {{ flight.source }} → {{ flight.destination }}
+        </option>
+    {% endfor %}
+</select>
+
+<label>Number of Seats</label>
+<input type="number" name="seats" min="1" class="form-control mb-2" required>
+
+<button class="btn btn-success">Confirm Booking</button>
+</form>
+
+{% endblock %}

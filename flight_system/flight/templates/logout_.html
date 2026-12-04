@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% if request.user.is_authenticated %}
+    <li class="nav-link text-warning">
+        {{ request.user.username }}
+    </li>
+    <li>
+        <a class="nav-link text-danger" href="{% url 'logout_' %}">
+            Logout
+        </a>
+    </li>
+{% else %}
+    <li>
+        <a class="nav-link" href="{% url 'login_' %}">
+            Login
+        </a>
+    </li>
+    <li>
+        <a class="nav-link" href="{% url 'register' %}">
+            Register
+        </a>
+    </li>
+{% endif %}
+
+{% endblock %}
